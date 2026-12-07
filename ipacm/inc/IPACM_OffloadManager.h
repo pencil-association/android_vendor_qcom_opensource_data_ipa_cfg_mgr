@@ -30,6 +30,7 @@
 #define _IPACM_OFFLOAD_MANAGER_H_
 
 #include <list>
+#include <vector>
 #include <stdint.h>
 #include <IOffloadManager.h>
 #include "IPACM_Defs.h"
